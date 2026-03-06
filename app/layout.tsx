@@ -14,12 +14,12 @@ const vercettiFont = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Mohit Virli ✌️",
-  description: "A frontend developer by profession, a creative at heart.",
-  keywords: "Mohit Virli, Frontend Engineer, React Developer, Three.js, Creative Developer, Web Development, Angular, JavaScript, TypeScript, Portfolio",
-  authors: [{ name: "Mohit Virli" }],
-  creator: "Mohit Virli",
-  publisher: "Mohit Virli",
+  title: "Dubey ✌️",
+  description: "Software Engineering undergraduate with strong experience in backend engineering, system design, and AI-powered applications.",
+  keywords: "Dubey, Backend Engineer, System Design, AI Applications, C++, Python, PostgreSQL, Supabase",
+  authors: [{ name: "Dubey" }],
+  creator: "Dubey",
+  publisher: "Dubey",
   formatDetection: {
     email: false,
     address: false,
@@ -36,17 +36,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
-    url: "https://mohitvirli.github.io",
-    siteName: "Mohit Virli's Portfolio",
+    title: "Dubey - Software Engineer",
+    description: "Software Engineering undergraduate with strong experience in backend engineering, system design, and AI-powered applications.",
+    url: "https://zatchbell1311-wq.github.io",
+    siteName: "Dubey's Portfolio",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
+    title: "Dubey - Software Engineer",
+    description: "Software Engineering undergraduate with strong experience in backend engineering, system design, and AI-powered applications.",
   },
   verification: {
     google: "GsRYY-ivL0F_VKkfs5KAeToliqz0gCrRAJKKmFkAxBA",
