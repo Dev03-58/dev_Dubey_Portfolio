@@ -14,6 +14,7 @@ const vercettiFont = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://dev03-58.github.io/dev_Dubey_Portfolio'),
   title: "Dev Dubey's Portfolio",
   description: "Detail-oriented B.Tech student and Software Engineer with hands-on experience in Web Development. Skilled in HTML, CSS, JavaScript, and digital workflow operations.",
   keywords: "Dev Dubey, Software Engineer, Web Developer, B.Tech, HTML, CSS, JavaScript, GitHub, Varanasi, India",
