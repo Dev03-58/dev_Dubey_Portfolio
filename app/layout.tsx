@@ -14,12 +14,12 @@ const vercettiFont = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Dubey ✌️",
-  description: "Software Engineering undergraduate with strong experience in backend engineering, system design, and AI-powered applications.",
-  keywords: "Dubey, Backend Engineer, System Design, AI Applications, C++, Python, PostgreSQL, Supabase",
-  authors: [{ name: "Dubey" }],
-  creator: "Dubey",
-  publisher: "Dubey",
+  title: "Dev Dubey's Portfolio",
+  description: "Detail-oriented B.Tech student and Software Engineer with hands-on experience in Web Development. Skilled in HTML, CSS, JavaScript, and digital workflow operations.",
+  keywords: "Dev Dubey, Software Engineer, Web Developer, B.Tech, HTML, CSS, JavaScript, GitHub, Varanasi, India",
+  authors: [{ name: "Dev Dubey" }],
+  creator: "Dev Dubey",
+  publisher: "Dev Dubey",
   formatDetection: {
     email: false,
     address: false,
@@ -36,20 +36,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Dubey - Software Engineer",
-    description: "Software Engineering undergraduate with strong experience in backend engineering, system design, and AI-powered applications.",
-    url: "https://zatchbell1311-wq.github.io",
-    siteName: "Dubey's Portfolio",
+    title: "Dev Dubey's Portfolio",
+    description: "Detail-oriented B.Tech student and Software Engineer with hands-on experience in Web Development. Skilled in HTML, CSS, JavaScript, and digital workflow operations.",
+    url: "https://devdubey033.github.io",
+    siteName: "Dev Dubey's Portfolio",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dubey - Software Engineer",
-    description: "Software Engineering undergraduate with strong experience in backend engineering, system design, and AI-powered applications.",
-  },
-  verification: {
-    google: "GsRYY-ivL0F_VKkfs5KAeToliqz0gCrRAJKKmFkAxBA",
+    title: "Dev Dubey's Portfolio",
+    description: "Detail-oriented B.Tech student and Software Engineer with hands-on experience in Web Development. Skilled in HTML, CSS, JavaScript, and digital workflow operations.",
   },
 };
 

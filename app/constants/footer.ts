@@ -5,12 +5,12 @@ export const FOOTER_LINKS: FooterLink[] = [
     name: 'LinkedIn',
     hoverText: 'Connect with me',
     icon: 'icons/linkedin.svg',
-    url: 'https://www.linkedin.com/in/d-dubeyofficialwork/',
+    url: 'https://linkedin.com/in/dev-dubey-6331b8301',
   },
   {
-    name: 'GitHub',
-    hoverText: 'Open Sourcing',
+    name: 'Email',
+    hoverText: 'devdubey033@gmail.com',
     icon: 'icons/github.svg',
-    url: 'https://github.com/zatchbell1311-wq',
+    url: 'mailto:devdubey033@gmail.com',
   }
 ];
